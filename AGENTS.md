@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Portfolio
+- Content lives in Cloud tables; storage buckets are private (workspace blocks public buckets), public files use signed URLs from the `portfolio` bucket. Why: policy.
+- ID/private documents go in `private-docs` bucket with documents.is_private=true; only admins read them. Why: owner requirement.
+- First signed-up account becomes admin via trigger. Why: single-owner site.
